@@ -1,6 +1,6 @@
 Look Here for More!
 
-* Reuse
+* ![](https://dummyimage.com/12/000000/000000) Reuse
 * DRY
 * BEM
 * Gulp
